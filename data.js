@@ -1,4 +1,4 @@
-window.UPDATED = "2026-12-28";
+window.UPDATED = "2026-12-29";
 window.RADIUS = 300;
 window.NEAR_INSIDE_200 = 1;
 window.LISTINGS = [
@@ -371,6 +371,36 @@ window.LISTINGS = [
   "furniture": "full",
   "price": 4.0,
   "link": "https://www.facebook.com/groups/cho.thue.can.ho.chung.cu.tai.hanoi/posts/1139572035548590",
+  "photos": []
+ },
+ {
+  "id": "B34",
+  "date": "2026-10-08",
+  "place": "CC Xa La CT2",
+  "group": "near",
+  "distance": 250,
+  "towerUnknown": false,
+  "duplicateOf": null,
+  "area": 110.0,
+  "beds": 3.0,
+  "furniture": "full",
+  "price": 11.0,
+  "link": null,
+  "photos": []
+ },
+ {
+  "id": "B36",
+  "date": "2026-12-17",
+  "place": "Xa La CT5A",
+  "group": "near",
+  "distance": 150,
+  "towerUnknown": false,
+  "duplicateOf": null,
+  "area": 95.0,
+  "beds": 3.0,
+  "furniture": null,
+  "price": null,
+  "link": "https://www.facebook.com/groups/phongtroquanhadong/posts/3533603496818868",
   "photos": []
  }
 ];

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Giá thuê Viện Bỏng</title>
+<meta name="description" content="Căn 101 m² ở chung cư Viện Bỏng (Hà Đông) nên đăng cho thuê giá bao nhiêu, so với các tin rao trong vài trăm mét quanh đó.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..800&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top wrap">
+  <p>Khảo giá thuê căn hộ quanh đường Lê Hữu Trác, Hà Đông</p>
+  <p class="muted">Cập nhật <span id="updated"></span></p>
+</header>
+
+<main>
+  <section class="advisor wrap" aria-labelledby="title">
+    <h1 id="title">Căn 101&nbsp;m² ở CC Viện Bỏng nên đăng giá bao nhiêu?</h1>
+
+    <fieldset class="segmented" id="condition">
+      <legend>Nội thất căn của bạn</legend>
+      <label><input type="radio" name="condition" value="basic" checked><span><b>Cơ bản</b><small>điều hoà, nóng lạnh, bếp, giường tủ</small></span></label>
+      <label><input type="radio" name="condition" value="full"><span><b>Đầy đủ</b><small>thêm tủ lạnh, máy giặt, bàn ghế</small></span></label>
+      <label><input type="radio" name="condition" value="new"><span><b>Mới toàn bộ</b><small>vừa sửa, đồ mới, vào ở ngay</small></span></label>
+    </fieldset>
+
+    <div class="answer" aria-live="polite">
+      <div class="answer-main">
+        <span>Đăng tin</span>
+        <strong><b id="ask"></b> triệu<small>/tháng</small></strong>
+      </div>
+      <div><span>Dự kiến chốt</span><strong id="deal"></strong></div>
+      <div><span>Không nên dưới</span><strong id="floor"></strong></div>
+    </div>
+    <p class="evidence" id="evidence"></p>
+
+    <div class="ruler-card">
+      <div class="ruler-head">
+        <h2>Thử một mức giá</h2>
+        <ul class="legend">
+          <li><i class="key key-vb"></i>Viện Bỏng</li>
+          <li><i class="key key-near"></i>Chung cư trong <span class="radius"></span></li>
+          <li><i class="key key-big"></i>Căn từ 100 m²</li>
+        </ul>
+      </div>
+      <svg id="ruler" role="img" aria-label="Thước giá: mỗi chấm là một căn đang rao"></svg>
+      <label class="sr-only" for="price">Mức giá bạn định đăng, triệu đồng mỗi tháng</label>
+      <input type="range" id="price" max="15" step="0.25">
+      <p class="verdict" id="verdict" aria-live="polite"></p>
+      <p class="hint">Kéo trên thước để đổi giá. Chạm vào một chấm để xem căn đó.</p>
+    </div>
+  </section>
+
+  <section class="wrap" aria-labelledby="h-comps">
+    <h2 id="h-comps">Hai căn 100&nbsp;m² đang rao tại Viện Bỏng</h2>
+    <p class="lead">Đây là hai căn sát với căn của bạn nhất, và là lý do khoảng giá nằm ở 10 đến 12 triệu.</p>
+    <div class="comps" id="comps"></div>
+    <div class="notes">
+      <div>
+        <h3>Đừng nhân đơn giá của căn nhỏ</h3>
+        <p>Căn 70&nbsp;m² ở đây rao <span id="small-range"></span>. Căn lớn rẻ hơn tính theo mét vuông, nên lấy đơn giá căn nhỏ nhân lên 101&nbsp;m² sẽ ra số cao quá mức.</p>
+      </div>
+      <div>
+        <h3>Khách có chỗ rẻ hơn ngay bên cạnh</h3>
+        <p>Xa La trong <span class="radius"></span> rao <span id="xala-range"></span>. Ở đó còn một căn 105&nbsp;m² 3 phòng ngủ đầy đủ đồ chưa công bố giá, nên hỏi giá trước khi đăng.</p>
+      </div>
+      <div>
+        <h3>Chỉ so với chung cư ở sát bên</h3>
+        <p>Trang tính Viện Bỏng và chung cư trong <span class="radius"></span> quanh đó. Riêng trong 200&nbsp;m, số căn lân cận có giá là <span id="inner-count"></span>, ít quá nên phải nới rộng.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" aria-labelledby="h-scatter">
+    <h2 id="h-scatter">Diện tích và giá rao</h2>
+    <p class="lead">Vạch vàng là khoảng từ giá sàn đến giá đăng cho căn 101&nbsp;m² theo nội thất bạn chọn ở trên.</p>
+    <div class="chart-card"><svg id="scatter" role="img" aria-label="Biểu đồ diện tích và giá thuê"></svg></div>
+  </section>
+
+  <section class="wrap" aria-labelledby="h-furniture">
+    <h2 id="h-furniture">Nhiều đồ hơn có được giá hơn?</h2>
+    <p class="lead">Chưa thấy rõ. Đơn giá các mức nội thất chồng lên nhau, một phần vì nhóm đầy đủ đồ có nhiều căn Xa La giá thấp và người đăng mô tả đồ rất tuỳ ý. Vạch đứng là giá giữa của mỗi nhóm.</p>
+    <div class="chart-card"><svg id="strip" role="img" aria-label="Đơn giá mỗi mét vuông theo mức nội thất"></svg></div>
+  </section>
+
+  <section class="wrap" aria-labelledby="h-list">
+    <h2 id="h-list">Tất cả tin đã khảo</h2>
+    <p class="lead" id="list-summary"></p>
+    <div class="filters">
+      <div class="chips" id="area-filter" role="group" aria-label="Khu vực">
+        <button type="button" data-group="all" aria-pressed="true">Tất cả</button>
+        <button type="button" data-group="vb" aria-pressed="false">Viện Bỏng</button>
+        <button type="button" data-group="near" aria-pressed="false">Lân cận</button>
+      </div>
+      <label class="check"><input type="checkbox" id="show-hidden"> Hiện cả tin trùng</label>
+      <label class="sort">Sắp xếp
+        <select id="sort">
+          <option value="price-desc">Giá cao trước</option>
+          <option value="price-asc">Giá thấp trước</option>
+          <option value="area-desc">Diện tích lớn trước</option>
+          <option value="unit-asc">Đơn giá thấp trước</option>
+          <option value="date-desc">Mới đăng trước</option>
+        </select>
+      </label>
+    </div>
+    <ul class="listings" id="listings"></ul>
+  </section>
+
+  <section class="wrap trust" aria-labelledby="h-trust">
+    <h2 id="h-trust">Con số này đáng tin đến đâu</h2>
+    <ul>
+      <li><b>Đây là giá rao, chưa phải giá thuê thật.</b> Mức chốt được ước theo mặc cả 5 đến 10%, chưa có hợp đồng nào để kiểm chứng.</li>
+      <li><b>Mẫu nhỏ.</b> <span id="trust-count"></span> Chỉ hai căn cỡ 100&nbsp;m² ở Viện Bỏng.</li>
+      <li><b>Mức "đầy đủ" và "mới toàn bộ" là suy ra.</b> Chưa có căn 100&nbsp;m² nào cùng mức đồ để so.</li>
+      <li><b>Khoảng cách là ước lượng.</b> Đo đường chim bay trên bản đồ OpenStreetMap từ giữa khu Viện Bỏng. Tin Xa La không ghi toà được tính vào vòng 300&nbsp;m.</li>
+      <li><b>Một số người đăng nhiều căn.</b> Giá của họ có thể làm lệch mặt bằng.</li>
+      <li><b>Nên làm trước khi đăng:</b> gọi hỏi giá chốt hai căn 100&nbsp;m² ở trên. Nếu đăng giá mà hai tuần ít người hỏi, hạ 0,5 triệu.</li>
+    </ul>
+    <p class="muted">Nguồn: đọc thủ công bài đăng trong các nhóm Facebook cho thuê ở Hà Đông. Tin trùng gộp làm một. Phòng trọ, nhà nguyên căn và chung cư ở xa hơn không tính. Trang không đăng tên hay số điện thoại người rao; mở bài gốc để liên hệ.</p>
+  </section>
+</main>
+
+<dialog id="detail" aria-labelledby="detail-title">
+  <form method="dialog"><button class="close" aria-label="Đóng">Đóng</button></form>
+  <div id="detail-body"></div>
+</dialog>
+<div class="tip" id="tip" hidden></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
